@@ -2,112 +2,122 @@
   {
     "id": "storia-01",
     "tipo": "storia",
-    "bozza": true,
+    "bozza": false,
     "quando": "2026-12-07T19:30:00+01:00",
     "immagini": [
       "/social/storia-01.jpg"
     ],
     "alt": "Anteprima del nuovo post: Collage di quadri astratti di Sara Citarella e la scritta Nuovi colori, stesse crepe",
-    "instagram": "Aggiungi lo sticker MENZIONE o il post condiviso, se vuoi"
-  },
-  {
-    "id": "storia-02",
-    "tipo": "storia",
-    "bozza": true,
-    "quando": "2026-12-09T19:30:00+01:00",
-    "immagini": [
-      "/social/storia-02.jpg"
-    ],
-    "alt": "Anteprima del nuovo post: Il quadro In front of the mirror appeso su una parete chiara sopra una panca",
-    "instagram": "Aggiungi lo sticker MENZIONE o il post condiviso, se vuoi"
-  },
-  {
-    "id": "storia-03",
-    "tipo": "storia",
-    "bozza": true,
-    "quando": "2026-12-11T19:30:00+01:00",
-    "immagini": [
-      "/social/storia-03.jpg"
-    ],
-    "alt": "Anteprima del nuovo post: Sara Citarella al lavoro nello studio, chiodi rossi su tela nera, tela bianca con colore rosso",
-    "instagram": "Aggiungi lo sticker MENZIONE o il post condiviso, se vuoi"
-  },
-  {
-    "id": "storia-04",
-    "tipo": "storia",
-    "bozza": true,
-    "quando": "2026-12-14T19:30:00+01:00",
-    "immagini": [
-      "/social/storia-04.jpg"
-    ],
-    "alt": "Anteprima del nuovo post: Citazione: Ci sono condizioni, persone, affetti e amori che ti staranno sempre addosso. Opera blu, 2022",
-    "instagram": "Aggiungi lo sticker MENZIONE o il post condiviso, se vuoi"
-  },
-  {
-    "id": "storia-05",
-    "tipo": "storia",
-    "bozza": true,
-    "quando": "2026-12-16T19:30:00+01:00",
-    "immagini": [
-      "/social/storia-05.jpg"
-    ],
-    "alt": "Anteprima del nuovo post: Dettaglio materico di comfort zone: griglia nera lucida in rilievo",
-    "instagram": "Aggiungi lo sticker MENZIONE o il post condiviso, se vuoi"
-  },
-  {
-    "id": "storia-06",
-    "tipo": "storia",
-    "bozza": true,
-    "quando": "2026-12-18T19:30:00+01:00",
-    "immagini": [
-      "/social/storia-06.jpg"
-    ],
-    "alt": "Anteprima del nuovo post: Ritratto in bianco e nero di Sara Citarella con le parole Autodidatta, Napoli, Astrazione",
-    "instagram": "Aggiungi lo sticker MENZIONE o il post condiviso, se vuoi"
-  },
-  {
-    "id": "storia-07",
-    "tipo": "storia",
-    "bozza": true,
-    "quando": "2026-12-21T19:30:00+01:00",
-    "immagini": [
-      "/social/storia-07.jpg"
-    ],
-    "alt": "Anteprima del nuovo post: Il quadro back home appeso su una parete scura sopra un mobile",
-    "instagram": "Aggiungi lo sticker MENZIONE o il post condiviso, se vuoi"
-  },
-  {
-    "id": "storia-08",
-    "tipo": "storia",
-    "bozza": true,
-    "quando": "2026-12-23T19:30:00+01:00",
-    "immagini": [
-      "/social/storia-08.jpg"
-    ],
-    "alt": "Anteprima del nuovo post: Quadri appesi alle transenne del Belvedere di San Martino a Napoli, mostra Fuori il recinto",
-    "instagram": "Aggiungi lo sticker MENZIONE o il post condiviso, se vuoi"
-  },
-  {
-    "id": "storia-09",
-    "tipo": "storia",
-    "bozza": true,
-    "quando": "2026-12-28T19:30:00+01:00",
-    "immagini": [
-      "/social/storia-09.jpg"
-    ],
-    "alt": "Anteprima del nuovo post: Due quadri gialli e neri a confronto, A e B: quale porteresti a casa?",
-    "instagram": "Aggiungi lo sticker MENZIONE o il post condiviso, se vuoi"
+    "instagram": "Aggiungi lo sticker MENZIONE o il post condiviso, se vuoi",
+    "prima": "2026-12-07T19:30:00+01:00"
   },
   {
     "id": "storia-10",
     "tipo": "storia",
-    "bozza": true,
-    "quando": "2026-12-30T19:30:00+01:00",
+    "bozza": false,
+    "quando": "2026-12-09T19:30:00+01:00",
     "immagini": [
       "/social/storia-10.jpg"
     ],
     "alt": "Le opere hanno una casa nuova: saracitarella.it",
     "link": "https://saracitarella.it/",
-    "instagram": "Sticker LINK: https://saracitarella.it"
+    "instagram": "Sticker LINK: https://saracitarella.it",
+    "prima": "2026-12-30T19:30:00+01:00"
+  },
+  {
+    "id": "storia-02",
+    "tipo": "storia",
+    "bozza": false,
+    "quando": "2026-12-11T19:30:00+01:00",
+    "immagini": [
+      "/social/storia-02.jpg"
+    ],
+    "alt": "Anteprima del nuovo post: Il quadro In front of the mirror appeso su una parete chiara sopra una panca",
+    "instagram": "Aggiungi lo sticker MENZIONE o il post condiviso, se vuoi",
+    "prima": "2026-12-09T19:30:00+01:00"
+  },
+  {
+    "id": "storia-03",
+    "tipo": "storia",
+    "bozza": false,
+    "quando": "2026-12-14T19:30:00+01:00",
+    "immagini": [
+      "/social/storia-03.jpg"
+    ],
+    "alt": "Anteprima del nuovo post: Sara Citarella al lavoro nello studio, chiodi rossi su tela nera, tela bianca con colore rosso",
+    "instagram": "Aggiungi lo sticker MENZIONE o il post condiviso, se vuoi",
+    "prima": "2026-12-11T19:30:00+01:00"
+  },
+  {
+    "id": "storia-04",
+    "tipo": "storia",
+    "bozza": false,
+    "quando": "2026-12-16T19:30:00+01:00",
+    "immagini": [
+      "/social/storia-04.jpg"
+    ],
+    "alt": "Anteprima del nuovo post: Citazione: Ci sono condizioni, persone, affetti e amori che ti staranno sempre addosso. Opera blu, 2022",
+    "instagram": "Aggiungi lo sticker MENZIONE o il post condiviso, se vuoi",
+    "prima": "2026-12-14T19:30:00+01:00"
+  },
+  {
+    "id": "storia-05",
+    "tipo": "storia",
+    "bozza": false,
+    "quando": "2026-12-18T19:30:00+01:00",
+    "immagini": [
+      "/social/storia-05.jpg"
+    ],
+    "alt": "Anteprima del nuovo post: Dettaglio materico di comfort zone: griglia nera lucida in rilievo",
+    "instagram": "Aggiungi lo sticker MENZIONE o il post condiviso, se vuoi",
+    "prima": "2026-12-16T19:30:00+01:00"
+  },
+  {
+    "id": "storia-06",
+    "tipo": "storia",
+    "bozza": false,
+    "quando": "2026-12-21T19:30:00+01:00",
+    "immagini": [
+      "/social/storia-06.jpg"
+    ],
+    "alt": "Anteprima del nuovo post: Ritratto in bianco e nero di Sara Citarella con le parole Autodidatta, Napoli, Astrazione",
+    "instagram": "Aggiungi lo sticker MENZIONE o il post condiviso, se vuoi",
+    "prima": "2026-12-18T19:30:00+01:00"
+  },
+  {
+    "id": "storia-07",
+    "tipo": "storia",
+    "bozza": false,
+    "quando": "2026-12-23T19:30:00+01:00",
+    "immagini": [
+      "/social/storia-07.jpg"
+    ],
+    "alt": "Anteprima del nuovo post: Il quadro back home appeso su una parete scura sopra un mobile",
+    "instagram": "Aggiungi lo sticker MENZIONE o il post condiviso, se vuoi",
+    "prima": "2026-12-21T19:30:00+01:00"
+  },
+  {
+    "id": "storia-08",
+    "tipo": "storia",
+    "bozza": false,
+    "quando": "2026-12-28T19:30:00+01:00",
+    "immagini": [
+      "/social/storia-08.jpg"
+    ],
+    "alt": "Anteprima del nuovo post: Quadri appesi alle transenne del Belvedere di San Martino a Napoli, mostra Fuori il recinto",
+    "instagram": "Aggiungi lo sticker MENZIONE o il post condiviso, se vuoi",
+    "prima": "2026-12-23T19:30:00+01:00"
+  },
+  {
+    "id": "storia-09",
+    "tipo": "storia",
+    "bozza": false,
+    "quando": "2026-12-30T19:30:00+01:00",
+    "immagini": [
+      "/social/storia-09.jpg"
+    ],
+    "alt": "Anteprima del nuovo post: Due quadri gialli e neri a confronto, A e B: quale porteresti a casa?",
+    "instagram": "Aggiungi lo sticker MENZIONE o il post condiviso, se vuoi",
+    "prima": "2026-12-28T19:30:00+01:00"
   }
 ]
