@@ -3,7 +3,11 @@ name: Social su Buffer
 # Avvio manuale: Actions → "Social su Buffer" → Run workflow.
 # "prova" controlla chiave, canale e immagini senza creare nulla; "pubblica" crea i post del file su Buffer
 # (quelli con "bozza": true restano tra le bozze, da controllare prima di pubblicarli).
+# Ogni mattina parte da solo con "programma": le bozze dei file social/ con "bozza": false
+# vengono programmate man mano che si liberano posti (Buffer gratuito: massimo 10 alla volta).
 on:
+  schedule:
+    - cron: '0 8 * * *'
   workflow_dispatch:
     inputs:
       file:
@@ -33,8 +37,8 @@ jobs:
       - name: Crea i post su Buffer
         env:
           BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
-          FILE: ${{ inputs.file }}
-          AZIONE: ${{ inputs.azione }}
+          FILE: ${{ inputs.file || 'social/post-dicembre.json' }}
+          AZIONE: ${{ inputs.azione || 'programma' }}
           SOLO: ${{ inputs.solo }}
         run: |
           case "$AZIONE" in

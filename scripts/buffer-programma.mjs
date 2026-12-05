@@ -36,7 +36,8 @@ console.log(`Bozze su ${ig.name}: ${bozze.length}`);
 const t = (s) => new Date(s).getTime();
 const piano = [];
 for (const v of voci) {
-  const b = bozze.find((x) => t(x.dueAt) === t(v.prima ?? v.quando));
+  if (v.bozza === true) continue; // ancora da controllare: resta in bozza
+  const b =bozze.find((x) => t(x.dueAt) === t(v.prima ?? v.quando));
   if (!b) { console.log(`- ${v.id}: bozza non trovata, la salto`); continue; }
   piano.push({ ...v, postId: b.id });
 }
@@ -53,7 +54,8 @@ for (const p of piano) {
   if (editPost.message) {
     console.error(`✗ ${p.id}: ${editPost.message}`);
     console.error(`Programmati ${fatti}; gli altri restano in bozza.`);
-    process.exit(1);
+    // Limite del piano gratuito (10 programmati): non è un errore, il resto si programma nei giorni seguenti.
+    process.exit(/limit reached/i.test(editPost.message) ? 0 : 1);
   }
   fatti++;
   console.log(`✓ ${p.id} programmato per ${editPost.post.dueAt} (${editPost.post.status})`);
