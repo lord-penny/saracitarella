@@ -10,9 +10,9 @@ on:
         description: File con i post (social/post-dicembre.json oppure social/storie-dicembre.json)
         default: social/post-dicembre.json
       azione:
-        description: prova oppure pubblica
+        description: "prova/pubblica: crea i post del file. programma-prova/programma: passa le bozze a programmati"
         type: choice
-        options: [prova, pubblica, schema]
+        options: [prova, pubblica, programma-prova, programma]
         default: prova
       solo:
         description: "Solo questi, separati da virgola (es. post-01,post-09). Vuoto = tutti quelli futuri"
@@ -36,4 +36,9 @@ jobs:
           FILE: ${{ inputs.file }}
           AZIONE: ${{ inputs.azione }}
           SOLO: ${{ inputs.solo }}
-        run: if [ "$AZIONE" = schema ]; then node scripts/buffer-schema.mjs; else node scripts/buffer-coda.mjs "$FILE" "$AZIONE" "$SOLO"; fi
+        run: |
+          case "$AZIONE" in
+            programma-prova) node scripts/buffer-programma.mjs prova ;;
+            programma) node scripts/buffer-programma.mjs programma ;;
+            *) node scripts/buffer-coda.mjs "$FILE" "$AZIONE" "$SOLO" ;;
+          esac
