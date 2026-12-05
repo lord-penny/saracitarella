@@ -12,7 +12,7 @@ on:
       azione:
         description: prova oppure pubblica
         type: choice
-        options: [prova, pubblica]
+        options: [prova, pubblica, schema]
         default: prova
       solo:
         description: "Solo questi, separati da virgola (es. post-01,post-09). Vuoto = tutti quelli futuri"
@@ -36,4 +36,4 @@ jobs:
           FILE: ${{ inputs.file }}
           AZIONE: ${{ inputs.azione }}
           SOLO: ${{ inputs.solo }}
-        run: node scripts/buffer-coda.mjs "$FILE" "$AZIONE" "$SOLO"
+        run: if [ "$AZIONE" = schema ]; then node scripts/buffer-schema.mjs; else node scripts/buffer-coda.mjs "$FILE" "$AZIONE" "$SOLO"; fi
