@@ -35,3 +35,7 @@ immagini/opere/   foto delle opere e ritratto
 - `immagini/web/{480,1000,1800}/`: versioni WebP leggere delle foto, create da `.github/scripts/versioni.py` (Action "Ottimizza foto"). Il sito le usa e ripiega sull originale se mancano.
 - Dopo una modifica a `style.css` o `app.js`, aggiornare il numero `?v=` in `index.html`.
 - Font ospitati in `font/` (niente Google Fonts, per il GDPR). Pagina `privacy/`. Content-Security-Policy nel `<head>` di ogni pagina: se si aggiunge un servizio esterno va aggiornata.
+
+## Instagram (Buffer)
+- `social/`: immagini e testi dei post e delle storie (`post-dicembre.json`, `storie-dicembre.json`). Non sono collegati dal sito e `robots.txt` li esclude.
+- Action "Social su Buffer" (avvio manuale): legge il file scelto e crea i post su Buffer con il segreto `BUFFER_API_KEY`. Prima "prova", poi "pubblica". Con `"bozza": true` i post restano tra le bozze di Buffer.

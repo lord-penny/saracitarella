@@ -1,0 +1,39 @@
+name: Social su Buffer
+
+# Avvio manuale: Actions → "Social su Buffer" → Run workflow.
+# "prova" controlla chiave, canale e immagini senza creare nulla; "pubblica" crea i post del file su Buffer
+# (quelli con "bozza": true restano tra le bozze, da controllare prima di pubblicarli).
+on:
+  workflow_dispatch:
+    inputs:
+      file:
+        description: File con i post (social/post-dicembre.json oppure social/storie-dicembre.json)
+        default: social/post-dicembre.json
+      azione:
+        description: prova oppure pubblica
+        type: choice
+        options: [prova, pubblica]
+        default: prova
+      solo:
+        description: "Solo questi, separati da virgola (es. post-01,post-09). Vuoto = tutti quelli futuri"
+        default: ''
+
+permissions:
+  contents: read
+
+concurrency:
+  group: social
+  cancel-in-progress: false
+
+jobs:
+  buffer:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+      - name: Crea i post su Buffer
+        env:
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+          FILE: ${{ inputs.file }}
+          AZIONE: ${{ inputs.azione }}
+          SOLO: ${{ inputs.solo }}
+        run: node scripts/buffer-coda.mjs "$FILE" "$AZIONE" "$SOLO"
