@@ -27,6 +27,7 @@ if (!ig) throw new Error('Nessun canale Instagram');
 const voci = [
   ...JSON.parse(await readFile('social/post-dicembre.json', 'utf8')),
   ...JSON.parse(await readFile('social/storie-dicembre.json', 'utf8')),
+  ...JSON.parse(await readFile('social/reel-dicembre.json', 'utf8')),
 ];
 const { posts } = await gql(`query { posts(first: 100, input: { organizationId: ${JSON.stringify(org)},
   filter: { channelIds: [${JSON.stringify(ig.id)}], status: [draft] } }) { edges { node { id dueAt status } } } }`);
@@ -48,7 +49,7 @@ if (azione !== 'programma') { console.log('Prova: nessuna modifica.'); process.e
 let fatti = 0;
 for (const p of piano) {
   const { editPost } = await gql(`mutation { editPost(input: { id: ${JSON.stringify(p.postId)}, dueAt: ${JSON.stringify(p.quando)},
-    mode: customScheduled, schedulingType: automatic, saveToDraft: false }) {
+    mode: customScheduled, schedulingType: ${p.notifica ? 'notification' : 'automatic'}, saveToDraft: false }) {
     ... on PostActionSuccess { post { id dueAt status } }
     ... on MutationError { message } } }`);
   if (editPost.message) {

@@ -39,3 +39,4 @@ immagini/opere/   foto delle opere e ritratto
 ## Instagram (Buffer)
 - `social/`: immagini e testi dei post e delle storie (`post-dicembre.json`, `storie-dicembre.json`). Non sono collegati dal sito e `robots.txt` li esclude.
 - Action "Social su Buffer" (avvio manuale): legge il file scelto e crea i post su Buffer con il segreto `BUFFER_API_KEY`. Prima "prova", poi "pubblica". Con `"bozza": true` i post restano tra le bozze di Buffer.
+- Reel (`reel-dicembre.json`): campo `"video"` al posto delle immagini, `"copertina"` = istante della copertina in millisecondi. Con `"notifica": true` Buffer manda un promemoria sul telefono all'ora prevista e il reel si pubblica dall'app Instagram, dove si sceglie la musica.
