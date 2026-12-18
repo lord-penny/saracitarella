@@ -44,13 +44,13 @@ const coda = JSON.parse(await readFile(file, 'utf8')).filter(
 console.log(`Da creare: ${coda.map((p) => `${p.id} (${p.quando})`).join(', ') || 'nessuno'}`);
 
 for (const p of coda) {
-  for (const img of p.immagini) {
+  for (const img of [...(p.immagini ?? []), ...(p.video ? [p.video] : [])]) {
     const head = await fetch(SITO + img, { method: 'HEAD' });
     if (!head.ok) throw new Error(`Immagine non raggiungibile: ${SITO + img} (${head.status})`);
   }
 }
 if (azione !== 'pubblica') {
-  console.log('Prova completata: chiave, canale e immagini ok. Nessun post creato.');
+  console.log('Prova completata: chiave, canale e file ok. Nessun post creato.');
   process.exit(0);
 }
 
@@ -66,13 +66,14 @@ async function carica(img, org) {
     });
     const j = await r.json().catch(() => ({}));
     if (r.ok && j.id) {
-      if (j.status && j.status !== 'ready') await new Promise((ok) => setTimeout(ok, 15000));
+      // I video richiedono più tempo per l'elaborazione.
+      if (j.status && j.status !== 'ready') await new Promise((ok) => setTimeout(ok, /\.mp4$/.test(nome) ? 60000 : 15000));
       return j.id;
     }
     ultimo = `${r.status} ${JSON.stringify(j)}`;
     await new Promise((ok) => setTimeout(ok, 10000 * tentativo));
   }
-  throw new Error(`Caricamento immagine ${nome} fallito: ${ultimo}`);
+  throw new Error(`Caricamento file ${nome} fallito: ${ultimo}`);
 }
 
 // Scrive l'input come letterale GraphQL (i valori di questi campi sono enum, senza virgolette).
@@ -91,25 +92,38 @@ const CREA = (input) => `mutation {
 
 let errori = 0;
 for (const p of coda) {
-  const storia = p.tipo === 'storia';
-  const instagram = storia
+  const instagram = p.tipo === 'storia'
     ? { type: 'story', shouldShareToFeed: false, ...(p.link ? { link: p.link } : {}) }
-    : { type: 'post', shouldShareToFeed: true };
+    : p.tipo === 'reel'
+      ? { type: 'reel', shouldShareToFeed: true }
+      : { type: 'post', shouldShareToFeed: true };
   try {
     const assets = [];
-    for (const img of p.immagini) assets.push({ image: { id: await carica(img, ig.org), metadata: { altText: p.alt } } });
-    const { createPost } = await gql(CREA({
+    for (const img of p.immagini ?? []) assets.push({ image: { id: await carica(img, ig.org), metadata: { altText: p.alt } } });
+    if (p.video) {
+      assets.push({ video: { id: await carica(p.video, ig.org), ...(p.copertina ? { metadata: { thumbnailOffset: p.copertina } } : {}) } });
+    }
+    const input = {
       channelId: ig.id,
       text: p.instagram,
-      schedulingType: 'automatic',
+      // "notifica": true -> Buffer manda un promemoria sul telefono e il post si completa (es. musica) e pubblica dall'app Instagram.
+      schedulingType: p.notifica ? 'notification' : 'automatic',
       mode: 'customScheduled',
       dueAt: p.quando,
       assets,
       metadata: { instagram },
       ...(p.bozza ? { saveToDraft: true } : {}),
-    }));
+    };
+    let { createPost } = await gql(CREA(input));
+    let bozza = p.bozza;
+    // Piano gratuito pieno (10 programmati): lo salvo in bozza, lo programma il controllo di ogni mattina.
+    if (createPost.message && /limit/i.test(createPost.message) && !p.bozza) {
+      console.log(`  ${p.id}: ${createPost.message} -> lo salvo in bozza`);
+      ({ createPost } = await gql(CREA({ ...input, saveToDraft: true })));
+      bozza = true;
+    }
     if (createPost.message) throw new Error(createPost.message);
-    console.log(`✓ ${p.id} ${p.bozza ? 'salvato tra le bozze' : 'programmato'} per ${createPost.post.dueAt}`);
+    console.log(`✓ ${p.id} ${bozza ? 'salvato tra le bozze' : 'programmato'} per ${createPost.post.dueAt}`);
   } catch (e) {
     errori++;
     console.error(`✗ ${p.id}: ${e.message}`);
