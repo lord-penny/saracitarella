@@ -1,0 +1,132 @@
+[
+  {
+    "id": "gen-storia-01",
+    "tipo": "storia",
+    "bozza": true,
+    "quando": "2027-01-04T19:30:00+01:00",
+    "prima": "2027-01-04T19:30:00+01:00",
+    "immagini": [
+      "/social/gennaio/storia-01.jpg"
+    ],
+    "alt": "Dettaglio del quadro Back home di Sara Citarella",
+    "instagram": "Back home: scopri l'opera",
+    "link": "https://saracitarella.it/opere/back-home/"
+  },
+  {
+    "id": "gen-storia-02",
+    "tipo": "storia",
+    "bozza": true,
+    "quando": "2027-01-06T19:30:00+01:00",
+    "prima": "2027-01-06T19:30:00+01:00",
+    "immagini": [
+      "/social/gennaio/storia-02.jpg"
+    ],
+    "alt": "Dettaglio del quadro Brain Matter: function and dysfunction di Sara Citarella",
+    "instagram": "Brain Matter: function and dysfunction: scopri l'opera",
+    "link": "https://saracitarella.it/opere/brain-matter-function-and-dysfunction/"
+  },
+  {
+    "id": "gen-storia-03",
+    "tipo": "storia",
+    "bozza": true,
+    "quando": "2027-01-08T19:30:00+01:00",
+    "prima": "2027-01-08T19:30:00+01:00",
+    "immagini": [
+      "/social/gennaio/storia-03.jpg"
+    ],
+    "alt": "Dettaglio del quadro Pink drama di Sara Citarella",
+    "instagram": "Pink drama: scopri l'opera",
+    "link": "https://saracitarella.it/opere/pink-drama/"
+  },
+  {
+    "id": "gen-storia-04",
+    "tipo": "storia",
+    "bozza": true,
+    "quando": "2027-01-11T19:30:00+01:00",
+    "prima": "2027-01-11T19:30:00+01:00",
+    "immagini": [
+      "/social/gennaio/storia-04.jpg"
+    ],
+    "alt": "Dettaglio del quadro Chaotic feelings di Sara Citarella",
+    "instagram": "Chaotic feelings: scopri l'opera",
+    "link": "https://saracitarella.it/opere/chaotic-feelings/"
+  },
+  {
+    "id": "gen-storia-05",
+    "tipo": "storia",
+    "bozza": true,
+    "quando": "2027-01-13T19:30:00+01:00",
+    "prima": "2027-01-13T19:30:00+01:00",
+    "immagini": [
+      "/social/gennaio/storia-05.jpg"
+    ],
+    "alt": "Dettaglio del quadro Again and again di Sara Citarella",
+    "instagram": "Again and again: scopri l'opera",
+    "link": "https://saracitarella.it/opere/again-and-again/"
+  },
+  {
+    "id": "gen-storia-06",
+    "tipo": "storia",
+    "bozza": true,
+    "quando": "2027-01-15T19:30:00+01:00",
+    "prima": "2027-01-15T19:30:00+01:00",
+    "immagini": [
+      "/social/gennaio/storia-06.jpg"
+    ],
+    "alt": "Dettaglio del quadro You always shine, they will believe it di Sara Citarella",
+    "instagram": "You always shine, they will believe it: scopri l'opera",
+    "link": "https://saracitarella.it/opere/you-always-shine-they-will-believe-it/"
+  },
+  {
+    "id": "gen-storia-07",
+    "tipo": "storia",
+    "bozza": true,
+    "quando": "2027-01-18T19:30:00+01:00",
+    "prima": "2027-01-18T19:30:00+01:00",
+    "immagini": [
+      "/social/gennaio/storia-07.jpg"
+    ],
+    "alt": "Dettaglio del quadro Unanswered questions or lies di Sara Citarella",
+    "instagram": "Unanswered questions or lies: scopri l'opera",
+    "link": "https://saracitarella.it/opere/unanswered-questions-or-lies/"
+  },
+  {
+    "id": "gen-storia-08",
+    "tipo": "storia",
+    "bozza": true,
+    "quando": "2027-01-20T19:30:00+01:00",
+    "prima": "2027-01-20T19:30:00+01:00",
+    "immagini": [
+      "/social/gennaio/storia-08.jpg"
+    ],
+    "alt": "Dettaglio del quadro Fallimenti di Sara Citarella",
+    "instagram": "Fallimenti: scopri l'opera",
+    "link": "https://saracitarella.it/opere/fallimenti/"
+  },
+  {
+    "id": "gen-storia-09",
+    "tipo": "storia",
+    "bozza": true,
+    "quando": "2027-01-22T19:30:00+01:00",
+    "prima": "2027-01-22T19:30:00+01:00",
+    "immagini": [
+      "/social/gennaio/storia-09.jpg"
+    ],
+    "alt": "Dettaglio del quadro Per tutti splende, come l'oro di Sara Citarella",
+    "instagram": "Per tutti splende, come l'oro: scopri l'opera",
+    "link": "https://saracitarella.it/opere/per-tutti-splende-come-l-oro-le-tenebre-invece-sono-per-poch/"
+  },
+  {
+    "id": "gen-storia-10",
+    "tipo": "storia",
+    "bozza": true,
+    "quando": "2027-01-25T19:30:00+01:00",
+    "prima": "2027-01-25T19:30:00+01:00",
+    "immagini": [
+      "/social/gennaio/storia-10.jpg"
+    ],
+    "alt": "Dettaglio del quadro In front of the mirror di Sara Citarella",
+    "instagram": "In front of the mirror: scopri l'opera",
+    "link": "https://saracitarella.it/opere/in-front-of-the-mirror/"
+  }
+]

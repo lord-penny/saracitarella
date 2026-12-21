@@ -11,7 +11,7 @@ on:
   workflow_dispatch:
     inputs:
       file:
-        description: File con i post (social/post-dicembre.json, social/storie-dicembre.json oppure social/reel-dicembre.json)
+        description: File con i post (es. social/post-gennaio.json, social/storie-gennaio.json)
         default: social/post-dicembre.json
       azione:
         description: "prova/pubblica: crea i post del file. programma-prova/programma: passa le bozze a programmati"
