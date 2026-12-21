@@ -2,7 +2,7 @@
 // Le bozze si riconoscono dall'orario con cui sono state create ("prima" nel file, oppure "quando" se manca).
 //   node scripts/buffer-programma.mjs prova     -> mostra cosa farebbe, senza cambiare nulla
 //   node scripts/buffer-programma.mjs programma -> programma le bozze in ordine di data
-import { readFile } from 'node:fs/promises';
+import { readFile, readdir } from 'node:fs/promises';
 
 const KEY = process.env.BUFFER_API_KEY;
 const [azione = 'prova'] = process.argv.slice(2);
@@ -24,11 +24,11 @@ const { channels } = await gql(`query { channels(input: { organizationId: ${JSON
 const ig = channels.find((c) => c.service === 'instagram');
 if (!ig) throw new Error('Nessun canale Instagram');
 
-const voci = [
-  ...JSON.parse(await readFile('social/post-dicembre.json', 'utf8')),
-  ...JSON.parse(await readFile('social/storie-dicembre.json', 'utf8')),
-  ...JSON.parse(await readFile('social/reel-dicembre.json', 'utf8')),
-];
+// Tutti i file .json della cartella social/ (post, storie e reel di ogni mese).
+const voci = [];
+for (const f of (await readdir('social')).filter((n) => n.endsWith('.json'))) {
+  voci.push(...JSON.parse(await readFile(`social/${f}`, 'utf8')));
+}
 const { posts } = await gql(`query { posts(first: 100, input: { organizationId: ${JSON.stringify(org)},
   filter: { channelIds: [${JSON.stringify(ig.id)}], status: [draft] } }) { edges { node { id dueAt status } } } }`);
 const bozze = posts.edges.map((e) => e.node);
