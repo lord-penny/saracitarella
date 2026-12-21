@@ -2,7 +2,7 @@
   {
     "id": "gen-storia-01",
     "tipo": "storia",
-    "bozza": true,
+    "bozza": false,
     "quando": "2027-01-04T19:30:00+01:00",
     "prima": "2027-01-04T19:30:00+01:00",
     "immagini": [
@@ -15,7 +15,7 @@
   {
     "id": "gen-storia-02",
     "tipo": "storia",
-    "bozza": true,
+    "bozza": false,
     "quando": "2027-01-06T19:30:00+01:00",
     "prima": "2027-01-06T19:30:00+01:00",
     "immagini": [
@@ -28,7 +28,7 @@
   {
     "id": "gen-storia-03",
     "tipo": "storia",
-    "bozza": true,
+    "bozza": false,
     "quando": "2027-01-08T19:30:00+01:00",
     "prima": "2027-01-08T19:30:00+01:00",
     "immagini": [
@@ -41,7 +41,7 @@
   {
     "id": "gen-storia-04",
     "tipo": "storia",
-    "bozza": true,
+    "bozza": false,
     "quando": "2027-01-11T19:30:00+01:00",
     "prima": "2027-01-11T19:30:00+01:00",
     "immagini": [
@@ -54,7 +54,7 @@
   {
     "id": "gen-storia-05",
     "tipo": "storia",
-    "bozza": true,
+    "bozza": false,
     "quando": "2027-01-13T19:30:00+01:00",
     "prima": "2027-01-13T19:30:00+01:00",
     "immagini": [
@@ -67,7 +67,7 @@
   {
     "id": "gen-storia-06",
     "tipo": "storia",
-    "bozza": true,
+    "bozza": false,
     "quando": "2027-01-15T19:30:00+01:00",
     "prima": "2027-01-15T19:30:00+01:00",
     "immagini": [
@@ -80,7 +80,7 @@
   {
     "id": "gen-storia-07",
     "tipo": "storia",
-    "bozza": true,
+    "bozza": false,
     "quando": "2027-01-18T19:30:00+01:00",
     "prima": "2027-01-18T19:30:00+01:00",
     "immagini": [
@@ -93,7 +93,7 @@
   {
     "id": "gen-storia-08",
     "tipo": "storia",
-    "bozza": true,
+    "bozza": false,
     "quando": "2027-01-20T19:30:00+01:00",
     "prima": "2027-01-20T19:30:00+01:00",
     "immagini": [
@@ -106,7 +106,7 @@
   {
     "id": "gen-storia-09",
     "tipo": "storia",
-    "bozza": true,
+    "bozza": false,
     "quando": "2027-01-22T19:30:00+01:00",
     "prima": "2027-01-22T19:30:00+01:00",
     "immagini": [
@@ -119,7 +119,7 @@
   {
     "id": "gen-storia-10",
     "tipo": "storia",
-    "bozza": true,
+    "bozza": false,
     "quando": "2027-01-25T19:30:00+01:00",
     "prima": "2027-01-25T19:30:00+01:00",
     "immagini": [
